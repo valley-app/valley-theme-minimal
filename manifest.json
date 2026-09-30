@@ -1,0 +1,12 @@
+{
+  "id": "minimal",
+  "name": "Minimal",
+  "version": "2.0.0",
+  "description": "Pure monochrome: square tabs, underline selection, flat controls, open whitespace, and quiet Light and Dark surfaces.",
+  "author": [
+    "nausicaa"
+  ],
+  "authorUrl": [
+    "https://github.com/valley-app"
+  ]
+}
