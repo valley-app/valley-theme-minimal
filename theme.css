@@ -1,4 +1,17 @@
 :root:where([data-design-theme='minimal']) {
+  --content-text: var(--title-color);
+  --content-muted: color-mix(in srgb, var(--text-secondary) 60%, var(--title-color));
+  --surface-raised: var(--container-color-light);
+  --input-elevated-bg: var(--control-bg);
+  --input-elevated-border: var(--control-border);
+  --input-elevated-placeholder: var(--content-muted);
+  --input-elevated-shadow: none;
+  --hover-bg-strong: color-mix(in srgb, var(--title-color) 14%, var(--container-color));
+  --menu-glass-bg: var(--menu-bg);
+  --menu-glass-border: var(--menu-border);
+  --menu-glass-shadow: var(--shadow-menu);
+  --button-contrast-bg: var(--title-color);
+  --button-contrast-text: var(--pane-bg);
   --default-interface-font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --default-text-font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --default-mono-font: 'SFMono-Regular', 'Consolas', 'Liberation Mono', monospace;
