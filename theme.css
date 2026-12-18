@@ -15,17 +15,17 @@
   --pane-border: transparent;
   --rail-gap: 2px;
   --rail-radius: var(--radius);
-  --rail-bg: var(--min-rail);
+  --rail-bg: var(--container-color);
   --rail-icon: var(--text-tertiary);
   --rail-hover-bg: var(--hover-bg);
   --rail-hover-icon: var(--title-color);
-  --rail-active-bg: var(--min-rail-active);
+  --rail-active-bg: var(--min-active-bg);
   --rail-active-icon: var(--title-color);
   --rail-border: transparent;
   --launcher-bg: var(--tab-bar-bg);
   --launcher-icon: var(--rail-icon);
   --launcher-hover-bg: var(--rail-hover-bg);
-  --launcher-active-bg: var(--min-active-bg);
+  --launcher-active-bg: var(--rail-active-bg);
   --sidebar-bg: var(--container-color);
   --sidebar-header-bg: var(--container-color);
   --sidebar-header-text: var(--title-color);
@@ -244,8 +244,6 @@
   --body-color: #efefee;
   --container-color-alt-transparent: color-mix(in srgb, #ffffff 88%, transparent);
   --min-elevated: #ffffff;
-  --min-rail: #ebebea;
-  --min-rail-active: #ffffff;
   --min-code-bg: #f6f6f5;
   --title-color: #111111;
   --text-color: #2a2a2a;
@@ -321,8 +319,6 @@
   --body-color: #222222;
   --container-color-alt-transparent: color-mix(in srgb, #1b1b1b 88%, transparent);
   --min-elevated: #232323;
-  --min-rail: #0a0a0a;
-  --min-rail-active: #262626;
   --min-code-bg: #171717;
   --title-color: #f0f0f0;
   --text-color: #d4d4d4;
