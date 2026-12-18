@@ -1,8 +1,8 @@
 {
   "id": "minimal",
   "name": "Minimal",
-  "version": "2.0.0",
-  "description": "Pure monochrome: square tabs, underline selection, flat controls, open whitespace, and quiet Light and Dark surfaces.",
+  "version": "3.0.0",
+  "description": "Quiet monochrome for writing: borderless panes separated only by tone, soft fills instead of indicator bars, Inter and JetBrains Mono, calm headings, a 700px reading column and a thin original icon set in Light and Dark.",
   "author": [
     "nausicaa"
   ],
