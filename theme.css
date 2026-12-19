@@ -252,6 +252,7 @@
   --textColorRGBA: color-mix(in srgb, #2a2a2a 40%, transparent);
   --accent-color: #111111;
   --accent-contrast: #ffffff;
+  --accent-button-text: #ffffff;
   --accent-tint-text: #111111;
   --accent-tint-bg: rgb(0 0 0 / 7%);
   --accent-soft-bg: rgb(0 0 0 / 4%);
@@ -327,6 +328,7 @@
   --textColorRGBA: color-mix(in srgb, #d4d4d4 40%, transparent);
   --accent-color: #f0f0f0;
   --accent-contrast: #141414;
+  --accent-button-text: #141414;
   --accent-tint-text: #f0f0f0;
   --accent-tint-bg: rgb(255 255 255 / 8%);
   --accent-soft-bg: rgb(255 255 255 / 4%);
