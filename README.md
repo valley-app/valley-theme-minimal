@@ -49,8 +49,8 @@ Calendar and every other plugin page take the same two tones: the page and the s
 ## Light and Dark, nothing to set up
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="gallery/dark/settings.png">
-  <img src="gallery/light/settings.png" alt="The Themes page in Settings with this theme applied and its own outline icons in the navigation.">
+  <source media="(prefers-color-scheme: dark)" srcset="gallery/dark/modes.png">
+  <img src="gallery/light/modes.png" alt="The same note in Dark and Light, split diagonally: Dark on the left, Light on the right.">
 </picture>
 
 Light is ink on white, Dark is light grey on near-black. The theme follows Valley's Light and Dark appearance, which you switch in the status bar, has no options of its own and brings a thin outline drawing for every system icon.

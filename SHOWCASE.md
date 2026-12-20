@@ -1,5 +1,7 @@
 # Minimal
 
+## A quiet theme for writing
+
 Quiet monochrome for writing: panes set apart by tone instead of lines, ink text in Inter, colour only where it means something, in Light and Dark.
 
 ![A style guide note in reading view, with headings, a checklist, a table, a quote, a tip and a code block, beside the file tree.](gallery/dark/note.png)
@@ -20,7 +22,7 @@ Calendar and every other plugin page take the same two tones: the page and the s
 
 ## Light and Dark, nothing to set up
 
-![The Themes page in Settings with this theme applied and its own outline icons in the navigation.](gallery/dark/settings.png)
+![The same note in Dark and Light, split diagonally: Dark on the left, Light on the right.](gallery/dark/modes.png)
 
 Light is ink on white, Dark is light grey on near-black. The theme follows Valley's Light and Dark appearance, which you switch in the status bar, has no options of its own and brings a thin outline drawing for every system icon.
 
