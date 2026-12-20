@@ -1,7 +1,7 @@
 {
   "id": "minimal",
   "name": "Minimal",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "description": "Quiet monochrome for writing: borderless panes separated only by tone, soft fills instead of indicator bars, Inter and JetBrains Mono, calm headings, a 700px reading column and a thin original icon set in Light and Dark.",
   "author": [
     "nausicaa"
