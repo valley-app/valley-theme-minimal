@@ -41,7 +41,7 @@ In editing mode the Markdown stays calm, code is set in JetBrains Mono on a soft
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="gallery/dark/calendar.png">
-  <img src="gallery/light/calendar.png" alt="A week of studio events in the Calendar, laid out as an hour grid beside the agenda.">
+  <img src="gallery/light/calendar.png" alt="A week of design work in the Calendar, laid out as an hour grid beside the agenda.">
 </picture>
 
 Calendar and every other plugin page take the same two tones: the page and the surrounding panes differ only in shade, with no rules between them. Active items get a soft fill instead of bars or borders, and the active tab joins the page.
